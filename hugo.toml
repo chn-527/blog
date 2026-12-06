@@ -1,0 +1,27 @@
+baseURL = "https://chenlab.cn/"
+locale = "zh-cn"
+title = "Chen Lab"
+theme = "PaperMod"
+defaultContentLanguage = "zh"
+
+[pagination]
+  pagerSize = 20
+
+[params]
+  author = "陈浩楠"
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+
+  [params.homeInfoParams]
+    Title = "Hi，我是陈浩楠"
+    Content = "记录 Linux、云服务器与运维学习的笔记。"
+
+[[menu.main]]
+  name = "文章"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  name = "关于"
+  url = "/about/"
+  weight = 20
