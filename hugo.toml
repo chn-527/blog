@@ -1,6 +1,6 @@
 baseURL = "https://chenlab.cn/"
 locale = "zh-cn"
-title = "Chen Lab"
+title = "Chen Ops"
 theme = "PaperMod"
 defaultContentLanguage = "zh"
 
