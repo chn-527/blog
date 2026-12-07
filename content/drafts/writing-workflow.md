@@ -1,22 +1,22 @@
 +++
-date = '2026-12-07T15:00:00+08:00'
+date = '2026-12-07T11:00:00+08:00'
 draft = true
 title = '博客写作流程备忘'
 +++
 
-## 站点：https://chenops.cn　本地目录：`D:\blog\content\drafts\writing-workingfiow`　仓库：chn-527/blog
-这份文件放在 `D:\blog\content\drafts\writing-workingfiow.md`，忘了随时打开看。
+## 站点：https://chenops.cn　本地目录：`D:\blog\content\drafts\writing-workflow`　仓库：chn-527/blog
+这份文件放在 `D:\blog\content\drafts\writing-workflow.md`，忘了随时打开看。
 
 
 ## 注意
 
-若放在 `D:\blog` 根目录（`D:\blog\writing-workingfiow.md`），这个位置是仓库里的说明文件，不会被 Hugo 当成文章发布，
+若放在 `D:\blog` 根目录（`D:\blog\writing-workflow.md`），这个位置是仓库里的说明文件，不会被 Hugo 当成文章发布，
 只是仓库里的一个普通 Markdown 文件，Hugo 只处理 `content\` 目录，所以不会生成网页，线上站点一点变化都没有
 
-如果放在 `D:\blog\content\writing-workingfiow.md`：Hugo 会把它当成一篇文章编译，但它没有文章头部`+++` 那几行元信息，
+如果放在 `D:\blog\content\writing-workflow.md`：Hugo 会把它当成一篇文章编译，但它没有文章头部`+++` 那几行元信息，
 会生成一个没标题、没日期、从首页列表看不到的奇怪页面，还可能被搜索引擎抓到。
 
-我选择把这份文件放在 `D:\blog\content\drafts\writing-workingfiow.md`，然后添加上文章头部`+++` 那几行元信息，设置draft=true，列为草稿
+我选择把这份文件放在 `D:\blog\content\drafts\writing-workflow.md`，然后添加上文章头部`+++` 那几行元信息，设置draft=true，列为草稿
 
 
 ## 一、认清楚目录长什么样
