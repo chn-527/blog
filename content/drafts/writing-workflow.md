@@ -376,3 +376,49 @@ SSH 配置出问题，检查 `C:\Users\86136\.ssh\config` 里是否还有这三�
 - [ ] 代码块的反引号是偶数个，深色框显示正常
 - [ ] 本地 `hugo server -D` 里看过了，标题、列表、图片都正常
 - [ ] `git status` 里只有本次该出现的文件，没有 `public\`、`resources\` 这类目录
+
+## 十二、构建GitHub 主页
+
+主页地址：https://github.com/chn-527
+
+### 六项资料（右上角头像 → Settings → Public profile）
+
+| 字段 | 填什么 |
+|---|---|
+| Profile picture | 干净背景的半身照，不要默认头像 |
+| Name | Chen Haonan，拼音利于检索 |
+| Bio | 运维方向 | Linux · MySQL · 自动化运维 | 泰山学院 2027 届 |
+| Location | Tai'an, China |
+| Website | https://chenops.cn ，把博客挂出来 |
+| Public email | 与简历一致的那个邮箱 |
+
+### Pin 置顶仓库
+
+个人主页右侧 Pinned 区块右上角 `Customize your pins` → 勾选 blog → Save pins。
+Settings 里找不到它，这是主页上的操作。
+
+同时进仓库详情页右栏 About → 齿轮，补三样：
+
+- Description：个人技术博客源码，Hugo + GitHub Actions 自动部署
+- Website：https://chenops.cn
+- Topics：hugo、github-pages、blog、linux（逐个回车添加）
+
+### 主页 README（效果最明显）
+
+新建仓库，名称必须等于用户名：`chn-527`。
+不要叫 `chn-527.github.io`，那会覆盖现有 Pages 域名配置。
+
+勾 Public + Add a README，然后把自我介绍写进 README.md，主页顶部就会显示这段内容，而不是空白。
+
+
+### 三个已经踩过的坑
+
+1. `draft = true` 只控制"不发布"，不负责隐藏；本地预览必须加 `-D` 才能看到草稿。
+2. `date` 写成未来时间等于文章不存在，Hugo 不报错、直接跳过；用 `hugo new` 自动填当前时间即可避免。
+3. 页面返回 200 但内容不对时，先看页面标题。正常是"文章名 | Chen Ops"，如果只有"Chen Ops"，说明这是兜底 404 页，页面根本没生成。
+
+### 判断文章到底发没发出去
+
+打开 https://chenops.cn/sitemap.xml ，里面列出所有已发布页面的完整地址。
+列表里没有那篇，说明构建时就跳过了，回头查 draft 和 date。
+
