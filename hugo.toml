@@ -11,17 +11,28 @@ defaultContentLanguage = "zh"
   author = "陈浩楠"
   ShowReadingTime = true
   ShowCodeCopyButtons = true
+  mainSections = ["linux", "mysql", "ops"]
 
   [params.homeInfoParams]
     Title = "Hi，我是陈浩楠"
-    Content = "记录 Linux、云服务器与运维学习的笔记。"
+    Content = "记录 Linux、MySQL 与自动化运维的学习笔记。"
 
 [[menu.main]]
-  name = "文章"
-  url = "/posts/"
+  name = "Linux"
+  url = "/linux/"
   weight = 10
+
+[[menu.main]]
+  name = "MySQL"
+  url = "/mysql/"
+  weight = 20
+
+[[menu.main]]
+  name = "自动化运维"
+  url = "/ops/"
+  weight = 30
 
 [[menu.main]]
   name = "关于"
   url = "/about/"
-  weight = 20
+  weight = 40
