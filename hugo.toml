@@ -1,4 +1,4 @@
-baseURL = "https://chenlab.cn/"
+baseURL = "https://chenops.cn/"
 locale = "zh-cn"
 title = "Chen Ops"
 theme = "PaperMod"
