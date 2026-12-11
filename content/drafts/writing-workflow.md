@@ -48,7 +48,7 @@ D:\blog
 
 ---
 
-##二、开两个 PowerShell 窗口
+## 二、开两个 PowerShell 窗口
 
 这是个关键习惯
 
