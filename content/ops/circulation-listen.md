@@ -81,7 +81,7 @@ fail_count=$((fail_count + 1))
 
 ## 用法
 
-[下载脚本](/files/circulation-listen.sh)
+[下载脚本](/files/circulation_listen.sh)
 
 ```bash
 

@@ -3,7 +3,7 @@
 # 流程:生产，压缩，备份，删除
 
 
-#记录本脚本生成日志文件的日志
+#记录本脚本文件的日志
 log_out(){
     log_path=compress.log
     echo "$1">>${log_path}
@@ -21,7 +21,7 @@ produce_log_files(){
         let "ip_count=RANDOM % 7 +2"
 
          #声明一个带索引的数组，存放ip
-         declare -a ip_arr
+        declare -a ip_arr
 
         #将ip存放到数组中
         for i in $(seq 1 ${ip_count})
